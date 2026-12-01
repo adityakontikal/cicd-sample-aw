@@ -8,6 +8,7 @@ envs:
   ist:
     autoDeploy: true
     ingress: true
+    autoDeploy: true
   prod:
     autoDeploy: false
     ingress: true
